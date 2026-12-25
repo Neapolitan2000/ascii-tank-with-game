@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "world_seed": 20261224,
+  "sim_time": 48978.394,
+  "last_trusted_utc": 1798177485.115,
+  "next_fish_id": 2,
+  "next_egg_id": 1,
+  "next_flake_id": 541,
+  "graze_roll_seq": 0,
+  "tank_burst_rem": 54.0,
+  "last_feed_sim_time": 48678.367,
+  "fish": [
+    {
+      "fish_id": 1,
+      "is_initial": true,
+      "stage": 5,
+      "energy": 9.960598,
+      "grow_sec": 0.0,
+      "egg_sec": 16449.776,
+      "egg_ready_at": null,
+      "low_sec": 0.0,
+      "has_shrunk_in_streak": false,
+      "zero_sec": 0.0,
+      "low_stage1_sec": 0.0,
+      "next_graze_zero_sec": 36000.0,
+      "burst_rem": 41.0,
+      "born_at": 0.0
+    }
+  ],
+  "eggs": [],
+  "plant": {
+    "stage": 2,
+    "hp": 8,
+    "food": 20,
+    "digest_sec": 284.674,
+    "full_sec": 4727.817,
+    "graze_cd_until": 0.0
+  },
+  "pending_flakes": [],
+  "unsynced_elapsed_sec": 0.0
+}

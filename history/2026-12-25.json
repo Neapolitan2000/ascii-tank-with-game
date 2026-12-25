@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-25",
+  "exported_at_utc": "2026-12-25T05:46:33Z",
+  "exported_at_local": "2026-12-25T13:46:33+08:00",
+  "last_trusted_utc": 1798177485.115,
+  "sim_days": 0.567,
+  "fish_count": 1,
+  "egg_count": 0,
+  "fish": [
+    {
+      "fish_id": 1,
+      "is_initial": true,
+      "stage": 5,
+      "discrete_bars": 10,
+      "energy": 9.961,
+      "grow_progress": 0.0,
+      "egg_progress": 0.2285,
+      "low_hours": 0.0,
+      "zero_hours": 0.0
+    }
+  ],
+  "eggs": [],
+  "plant": {
+    "stage": 2,
+    "hp": 8,
+    "hp_max": 8,
+    "food": 20,
+    "food_cap": 20,
+    "grow_progress": 0.5253
+  }
+}
