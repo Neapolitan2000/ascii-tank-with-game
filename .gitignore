@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.alma-snapshots/
+.pytest_cache/
+*.bak
+*.tmp
+.DS_Store

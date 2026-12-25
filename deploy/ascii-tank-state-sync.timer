@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily GitHub state upload for ASCII Tank (runs on next boot if missed)
+
+[Timer]
+# 每天触发一次；若当天处于关机状态，Persistent=true 会在下次开机连网后自动补传！
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=180s
+Unit=ascii-tank-state-sync.service
+
+[Install]
+WantedBy=timers.target

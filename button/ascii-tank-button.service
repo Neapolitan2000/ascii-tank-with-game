@@ -1,0 +1,10 @@
+[Unit]
+Description=ASCII Tank feed and power button on GPIO3
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/python3 -I -u /usr/local/lib/ascii-tank/tank_button.py --live
+Environment=GPIOZERO_PIN_FACTORY=lgpio
+
+[Install]
+WantedBy=multi-user.target

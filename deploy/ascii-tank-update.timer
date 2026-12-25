@@ -1,0 +1,12 @@
+[Unit]
+Description=Weekly GitHub update check for ASCII Tank (runs on next boot if missed)
+
+[Timer]
+# 每周触发一次；若触发窗口处于关机状态，Persistent=true 会记录上次时间并在下次开机连网后自动补跑！
+OnCalendar=weekly
+Persistent=true
+RandomizedDelaySec=120s
+Unit=ascii-tank-update.service
+
+[Install]
+WantedBy=timers.target

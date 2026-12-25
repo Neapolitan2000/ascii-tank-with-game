@@ -1,0 +1,8 @@
+[Unit]
+Description=ASCII Tank GitHub auto-updater
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/ascii-tank-updater.sh
+Nice=10

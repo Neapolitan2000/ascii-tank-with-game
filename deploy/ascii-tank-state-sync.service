@@ -1,0 +1,8 @@
+[Unit]
+Description=ASCII Tank daily state snapshot upload to GitHub (tank-state branch)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/ascii-tank-state-sync.sh
+Nice=10
