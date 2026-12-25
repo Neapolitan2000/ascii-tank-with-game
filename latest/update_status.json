@@ -1,0 +1,10 @@
+{
+  "status": "updated",
+  "deployed_rev": "655639b",
+  "deployed_rev_full": "655639b6d60e2480c29b41e9fd13562eb4c71325",
+  "target_rev": "655639b",
+  "target_rev_full": "655639b6d60e2480c29b41e9fd13562eb4c71325",
+  "updated_at_utc": "2026-12-25T05:58:15Z",
+  "updated_at_local": "2026-12-25T13:58:15+08:00",
+  "message": "新版鱼缸已健康启动 (PID=2183)"
+}
