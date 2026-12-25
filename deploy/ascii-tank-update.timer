@@ -1,11 +1,13 @@
 [Unit]
-Description=Weekly GitHub update check for ASCII Tank (runs on next boot if missed)
+Description=Boot & daily lightweight GitHub update check for ASCII Tank
 
 [Timer]
-# 每周触发一次；若触发窗口处于关机状态，Persistent=true 会记录上次时间并在下次开机连网后自动补跑！
-OnCalendar=weekly
+# 每次开机 45 秒后做一次 1KB 轻量 commit 比对，有新提交当场升级；
+# 若鱼缸长期不关机，每天也会兜底检查一次。
+OnBootSec=45s
+OnCalendar=daily
 Persistent=true
-RandomizedDelaySec=120s
+RandomizedDelaySec=60s
 Unit=ascii-tank-update.service
 
 [Install]
