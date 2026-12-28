@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "world_seed": 20261224,
-  "sim_time": 219799.749,
-  "last_trusted_utc": 1798348282.018,
+  "sim_time": 341334.4,
+  "last_trusted_utc": 1798469816.671,
   "next_fish_id": 2,
-  "next_egg_id": 1,
-  "next_flake_id": 1411,
+  "next_egg_id": 2,
+  "next_flake_id": 1921,
   "graze_roll_seq": 0,
-  "tank_burst_rem": 37.0,
-  "last_feed_sim_time": 219799.749,
+  "tank_burst_rem": 54.0,
+  "last_feed_sim_time": 341334.4,
   "fish": [
     {
       "fish_id": 1,
       "is_initial": true,
       "stage": 5,
-      "energy": 4.209039,
+      "energy": 9.9941,
       "grow_sec": 0.0,
-      "egg_sec": 43385.435,
+      "egg_sec": 17751.259,
       "egg_ready_at": null,
       "low_sec": 0.0,
       "has_shrunk_in_streak": false,
       "zero_sec": 0.0,
       "low_stage1_sec": 0.0,
       "next_graze_zero_sec": 36000.0,
-      "burst_rem": 24.0,
+      "burst_rem": 41.0,
       "born_at": 0.0
     }
   ],
@@ -31,310 +31,190 @@
   "plant": {
     "stage": 4,
     "hp": 16,
-    "food": 29,
-    "digest_sec": 3277.101,
+    "food": 44,
+    "digest_sec": 31.121,
     "full_sec": 0.0,
     "graze_cd_until": 0.0
   },
   "pending_flakes": [
     {
-      "flake_id": 1361,
+      "flake_id": 1891,
       "owner_fish_id": 1,
-      "settle_at": 219793.864,
+      "settle_at": 341336.9,
       "stage_snapshot": 5
     },
     {
-      "flake_id": 1362,
-      "owner_fish_id": 1,
-      "settle_at": 219794.179,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1363,
-      "owner_fish_id": 1,
-      "settle_at": 219794.494,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1364,
-      "owner_fish_id": 1,
-      "settle_at": 219794.809,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1365,
-      "owner_fish_id": 1,
-      "settle_at": 219795.123,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1366,
-      "owner_fish_id": 1,
-      "settle_at": 219795.438,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1367,
-      "owner_fish_id": 1,
-      "settle_at": 219795.753,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1368,
-      "owner_fish_id": 1,
-      "settle_at": 219796.068,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1369,
-      "owner_fish_id": 1,
-      "settle_at": 219796.383,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1370,
-      "owner_fish_id": 1,
-      "settle_at": 219796.698,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1371,
-      "owner_fish_id": 1,
-      "settle_at": 219797.012,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1372,
-      "owner_fish_id": 1,
-      "settle_at": 219797.327,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1373,
-      "owner_fish_id": 1,
-      "settle_at": 219797.642,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1374,
-      "owner_fish_id": 1,
-      "settle_at": 219797.957,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1375,
-      "owner_fish_id": 1,
-      "settle_at": 219798.272,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1376,
-      "owner_fish_id": 1,
-      "settle_at": 219798.586,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1377,
-      "owner_fish_id": 1,
-      "settle_at": 219798.901,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1378,
+      "flake_id": 1892,
       "owner_fish_id": null,
-      "settle_at": 219801.216,
+      "settle_at": 341347.4,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1379,
+      "flake_id": 1893,
       "owner_fish_id": null,
-      "settle_at": 219801.266,
+      "settle_at": 341347.45,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1380,
+      "flake_id": 1894,
       "owner_fish_id": null,
-      "settle_at": 219801.316,
+      "settle_at": 341347.5,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1381,
-      "owner_fish_id": 1,
-      "settle_at": 219802.249,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1382,
-      "owner_fish_id": 1,
-      "settle_at": 219802.721,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1383,
-      "owner_fish_id": 1,
-      "settle_at": 219803.193,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1384,
-      "owner_fish_id": 1,
-      "settle_at": 219803.666,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1385,
-      "owner_fish_id": 1,
-      "settle_at": 219804.138,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1386,
-      "owner_fish_id": 1,
-      "settle_at": 219804.61,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1387,
-      "owner_fish_id": 1,
-      "settle_at": 219805.082,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1388,
-      "owner_fish_id": 1,
-      "settle_at": 219805.554,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1389,
-      "owner_fish_id": 1,
-      "settle_at": 219806.027,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1390,
-      "owner_fish_id": 1,
-      "settle_at": 219806.499,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1391,
-      "owner_fish_id": 1,
-      "settle_at": 219806.971,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1392,
-      "owner_fish_id": 1,
-      "settle_at": 219807.443,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1393,
-      "owner_fish_id": 1,
-      "settle_at": 219807.916,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1394,
-      "owner_fish_id": 1,
-      "settle_at": 219808.388,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1395,
-      "owner_fish_id": 1,
-      "settle_at": 219808.86,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1396,
-      "owner_fish_id": 1,
-      "settle_at": 219809.332,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1397,
-      "owner_fish_id": 1,
-      "settle_at": 219809.804,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1398,
-      "owner_fish_id": 1,
-      "settle_at": 219810.277,
-      "stage_snapshot": 5
-    },
-    {
-      "flake_id": 1399,
+      "flake_id": 1895,
       "owner_fish_id": null,
-      "settle_at": 219812.749,
+      "settle_at": 341347.55,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1400,
+      "flake_id": 1896,
       "owner_fish_id": null,
-      "settle_at": 219812.799,
+      "settle_at": 341347.6,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1401,
+      "flake_id": 1897,
       "owner_fish_id": null,
-      "settle_at": 219812.849,
+      "settle_at": 341347.65,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1402,
+      "flake_id": 1898,
       "owner_fish_id": null,
-      "settle_at": 219812.899,
+      "settle_at": 341347.7,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1403,
+      "flake_id": 1899,
       "owner_fish_id": null,
-      "settle_at": 219812.949,
+      "settle_at": 341347.75,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1404,
+      "flake_id": 1900,
       "owner_fish_id": null,
-      "settle_at": 219812.999,
+      "settle_at": 341347.8,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1405,
+      "flake_id": 1901,
       "owner_fish_id": null,
-      "settle_at": 219813.049,
+      "settle_at": 341347.85,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1406,
+      "flake_id": 1902,
       "owner_fish_id": null,
-      "settle_at": 219813.099,
+      "settle_at": 341347.9,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1407,
+      "flake_id": 1903,
       "owner_fish_id": null,
-      "settle_at": 219813.149,
+      "settle_at": 341347.95,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1408,
+      "flake_id": 1904,
       "owner_fish_id": null,
-      "settle_at": 219813.199,
+      "settle_at": 341348.0,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1409,
+      "flake_id": 1905,
       "owner_fish_id": null,
-      "settle_at": 219813.249,
+      "settle_at": 341348.05,
       "stage_snapshot": 0
     },
     {
-      "flake_id": 1410,
+      "flake_id": 1906,
       "owner_fish_id": null,
-      "settle_at": 219813.299,
+      "settle_at": 341348.1,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1907,
+      "owner_fish_id": null,
+      "settle_at": 341348.15,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1908,
+      "owner_fish_id": null,
+      "settle_at": 341348.2,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1909,
+      "owner_fish_id": null,
+      "settle_at": 341348.25,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1910,
+      "owner_fish_id": null,
+      "settle_at": 341348.3,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1911,
+      "owner_fish_id": null,
+      "settle_at": 341348.35,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1912,
+      "owner_fish_id": null,
+      "settle_at": 341348.4,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1913,
+      "owner_fish_id": null,
+      "settle_at": 341348.45,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1914,
+      "owner_fish_id": null,
+      "settle_at": 341348.5,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1915,
+      "owner_fish_id": null,
+      "settle_at": 341348.55,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1916,
+      "owner_fish_id": null,
+      "settle_at": 341348.6,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1917,
+      "owner_fish_id": null,
+      "settle_at": 341348.65,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1918,
+      "owner_fish_id": null,
+      "settle_at": 341348.7,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1919,
+      "owner_fish_id": null,
+      "settle_at": 341348.75,
+      "stage_snapshot": 0
+    },
+    {
+      "flake_id": 1920,
+      "owner_fish_id": null,
+      "settle_at": 341348.8,
       "stage_snapshot": 0
     }
   ],
