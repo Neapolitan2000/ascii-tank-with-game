@@ -2,11 +2,11 @@
   "schema_version": 2,
   "deployed_rev": "655639b",
   "deployed_rev_full": "655639b6d60e2480c29b41e9fd13562eb4c71325",
-  "date": "2026-12-28",
-  "exported_at_utc": "2026-12-28T14:58:09Z",
-  "exported_at_local": "2026-12-28T22:58:09+08:00",
-  "last_trusted_utc": 1798469816.671,
-  "sim_days": 3.951,
+  "date": "2026-12-29",
+  "exported_at_utc": "2026-12-29T01:14:34Z",
+  "exported_at_local": "2026-12-29T09:14:34+08:00",
+  "last_trusted_utc": 1798506857.963,
+  "sim_days": 4.379,
   "fish_count": 1,
   "egg_count": 0,
   "fish": [
@@ -14,10 +14,10 @@
       "fish_id": 1,
       "is_initial": true,
       "stage": 5,
-      "discrete_bars": 10,
-      "energy": 9.994,
+      "discrete_bars": 6,
+      "energy": 5.637,
       "grow_progress": 0.0,
-      "egg_progress": 0.2465,
+      "egg_progress": 0.5113,
       "low_hours": 0.0,
       "zero_hours": 0.0
     }
@@ -27,7 +27,7 @@
     "stage": 4,
     "hp": 16,
     "hp_max": 16,
-    "food": 44,
+    "food": 35,
     "food_cap": 44,
     "grow_progress": 1.0
   }
