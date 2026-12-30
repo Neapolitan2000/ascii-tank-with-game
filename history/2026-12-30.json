@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "deployed_rev": "655639b",
+  "deployed_rev_full": "655639b6d60e2480c29b41e9fd13562eb4c71325",
+  "date": "2026-12-30",
+  "exported_at_utc": "2026-12-30T04:22:28Z",
+  "exported_at_local": "2026-12-30T12:22:28+08:00",
+  "last_trusted_utc": 1798604526.218,
+  "sim_days": 5.51,
+  "fish_count": 1,
+  "egg_count": 1,
+  "fish": [
+    {
+      "fish_id": 1,
+      "is_initial": true,
+      "stage": 5,
+      "discrete_bars": 4,
+      "energy": 3.905,
+      "grow_progress": 0.0,
+      "egg_progress": 0.0983,
+      "low_hours": 0.0,
+      "zero_hours": 0.0
+    }
+  ],
+  "eggs": [
+    {
+      "egg_id": 2,
+      "hatch_progress": 0.4431,
+      "hours_left": 13.36,
+      "x": 225.0
+    }
+  ],
+  "plant": {
+    "stage": 4,
+    "hp": 16,
+    "hp_max": 16,
+    "food": 32,
+    "food_cap": 44,
+    "grow_progress": 1.0
+  }
+}
